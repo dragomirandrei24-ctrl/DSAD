@@ -56,7 +56,6 @@ plt.title("Proiecția LDA (Z1 vs Z2)")
 plt.legend()
 plt.show()
 
-
 def f_distributii(set_date, lista_predictori, nume_clasa):
     n = len(lista_predictori)
     randuri = int(np.ceil(n / 3))
