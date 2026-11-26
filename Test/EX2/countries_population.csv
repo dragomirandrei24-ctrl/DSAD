@@ -1,0 +1,239 @@
+Country_Number,Country,Continent,Population
+4,Afghanistan,Asia,39232003
+8,Albania,Europe,3101621
+12,Algeria,Africa,44758398
+16,American Samoa,Oceania,44620
+20,Andorra,Europe,85468
+24,Angola,Africa,35981281
+28,Antigua and Barbuda,North_America,101489
+31,Azerbaijan,Europe,10420515
+32,Argentina,South_America,46621847
+36,Australia,Oceania,26461166
+40,Austria,Europe,8940860
+44,The Bahamas,North_America,358508
+48,Bahrain,Asia,1553886
+50,Bangladesh,Asia,167184465
+51,Armenia,Europe,2989091
+52,Barbados,North_America,303431
+56,Belgium,Europe,11913633
+60,Bermuda,North_America,72576
+64,Bhutan,Asia,876181
+68,Bolivia,South_America,12186079
+70,Bosnia and Herzegovina,Europe,3807764
+72,Botswana,Africa,2417596
+76,Brazil,South_America,218689757
+84,Belize,North_America,419137
+90,Solomon Islands,Oceania,714766
+92,British Virgin Islands,North_America,39369
+96,Brunei,Asia,484991
+100,Bulgaria,Europe,6827736
+104,Myanmar,Asia,57970293
+108,Burundi,Africa,13162952
+112,Belarus,Europe,9383853
+116,Cambodia,Asia,16891245
+120,Cameroon,Africa,30135732
+124,Canada,North_America,38516736
+132,Cape Verde,Africa,603901
+136,Cayman Islands,North_America,65483
+140,Central African Republic,Africa,5552228
+144,Sri Lanka,Asia,23326272
+148,Chad,Africa,18523165
+152,Chile,South_America,18549457
+156,China,Asia,1413142846
+158,Taiwan,Asia,23588613
+162,Christmas Island,Asia,2205
+166,Cocos (Keeling) Islands,Asia,596
+170,Colombia,South_America,49336454
+174,Comoros,Africa,888378
+178,Republic of the Congo,Africa,5677493
+180,Democratic Republic of the Congo,Africa,111859928
+184,Cook Islands,Oceania,7939
+188,Costa Rica,North_America,5256612
+191,Croatia,Europe,4169239
+192,Cuba,North_America,10985974
+196,Cyprus,Europe,1308120
+203,Czech Republic,Europe,10706242
+204,Benin,Africa,14219908
+208,Denmark,Europe,5946984
+212,Dominica,North_America,74656
+214,Dominican Republic,North_America,10790744
+218,Ecuador,South_America,17483326
+222,El Salvador,North_America,6602370
+226,Equatorial Guinea,Africa,1737695
+231,Ethiopia,Africa,116462712
+232,Eritrea,Africa,6274796
+233,Estonia,Europe,1202762
+234,Faroe Islands,Europe,52600
+238,Falkland Islands,South_America,3662
+242,Fiji,Oceania,947760
+246,Finland,Europe,5614571
+250,France,Europe,68521974
+258,French Polynesia,Oceania,301488
+262,Djibouti,Africa,976143
+266,Gabon,Africa,2397368
+268,Georgia,Europe,4927228
+270,The Gambia,Africa,2468569
+275,West Bank,Asia,2949246
+276,Germany,Europe,84220184
+288,Ghana,Africa,33846114
+292,Gibraltar,Europe,29629
+296,Kiribati,Oceania,115372
+300,Greece,Europe,10497595
+304,Greenland,North_America,57777
+308,Grenada,North_America,114299
+312,Guadeloupe,North_America,378561
+316,Guam,Oceania,169330
+320,Guatemala,North_America,17980803
+324,Guinea,Africa,13607249
+328,Guyana,South_America,791739
+332,Haiti,North_America,11470261
+336,Vatican City,Europe,1000
+340,Honduras,North_America,9571352
+344,Hong Kong,Asia,7288167
+348,Hungary,Europe,9670009
+352,Iceland,Europe,360872
+356,India,Asia,1399179585
+360,Indonesia,Asia,279476346
+364,Iran,Asia,87590873
+368,Iraq,Asia,41266109
+372,Ireland,Europe,5323991
+376,Israel,Asia,9043387
+380,Italy,Europe,61021855
+384,Ivory Coast,Africa,29344847
+388,Jamaica,North_America,2820982
+392,Japan,Asia,123719238
+398,Kazakhstan,Asia,19543464
+400,Jordan,Asia,11086716
+404,Kenya,Africa,57052004
+408,North Korea,Asia,26072217
+410,South Korea,Asia,51966948
+414,Kuwait,Asia,3103580
+417,Kyrgyzstan,Asia,6122781
+418,Laos,Asia,7852377
+422,Lebanon,Asia,5331203
+426,Lesotho,Africa,2210646
+428,Latvia,Europe,1821750
+430,Liberia,Africa,5506280
+434,Libya,Africa,7252573
+438,Liechtenstein,Europe,39993
+440,Lithuania,Europe,2655755
+442,Luxembourg,Europe,660924
+446,Macau,Asia,639971
+450,Madagascar,Africa,28812195
+454,Malawi,Africa,21279597
+458,Malaysia,Asia,34219975
+462,Maldives,Asia,521021
+466,Mali,Africa,21359722
+470,Malta,Europe,467138
+478,Mauritania,Africa,4244878
+480,Mauritius,Africa,1309448
+484,Mexico,North_America,129875529
+492,Monaco,Europe,31597
+496,Mongolia,Asia,3255468
+498,Moldova,Europe,3250532
+499,Montenegro,Europe,602445
+500,Montserrat,North_America,5440
+504,Morocco,Africa,37067420
+508,Mozambique,Africa,32513805
+512,Oman,Asia,3833465
+516,Namibia,Africa,2777232
+520,Nauru,Oceania,9852
+524,Nepal,Asia,30899443
+528,Netherlands,Europe,17463930
+531,Curaçao,North_America,152849
+533,Aruba,North_America,123702
+534,Sint Maarten,North_America,45677
+535,Caribbean Netherlands,North_America,30397
+540,New Caledonia,Oceania,300682
+548,Vanuatu,Oceania,313046
+554,New Zealand,Oceania,5109702
+558,Nicaragua,North_America,6359689
+562,Niger,Africa,25396840
+566,Nigeria,Africa,230842743
+570,Niue,Oceania,2000
+574,Norfolk Island,Oceania,1748
+578,Norway,Europe,5597924
+580,Northern Mariana Islands,Oceania,51295
+581,United States Minor Outlying Islands,Oceania,300
+583,Federated States of Micronesia,Oceania,100319
+584,Marshall Islands,Oceania,80966
+585,Palau,Oceania,21779
+586,Pakistan,Asia,247653551
+591,Panama,North_America,4404108
+598,Papua New Guinea,Oceania,9819350
+600,Paraguay,South_America,7439863
+604,Peru,South_America,32440172
+608,Philippines,Asia,116434200
+612,Pitcairn Islands,Oceania,50
+616,Poland,Europe,37991766
+620,Portugal,Europe,10223150
+624,Guinea-Bissau,Africa,2078820
+626,Timor-Leste,Asia,1476042
+630,Puerto Rico,North_America,3057311
+634,Qatar,Asia,2532104
+642,Romania,Europe,18326327
+643,Russia,Europe,141698923
+646,Rwanda,Africa,13400541
+652,Saint Barthélemy,North_America,7093
+654,"Saint Helena, Ascension and Tristan da Cunha",Africa,7935
+659,Saint Kitts and Nevis,North_America,54817
+660,Anguilla,North_America,19079
+662,Saint Lucia,North_America,167591
+663,Saint-Martin,North_America,32897
+666,Saint Pierre and Miquelon,North_America,5195
+670,Saint Vincent and the Grenadines,North_America,100804
+674,San Marino,Europe,34892
+678,São Tomé and Príncipe,Africa,220372
+682,Saudi Arabia,Asia,35939806
+686,Senegal,Africa,18384660
+688,Serbia,Europe,6693375
+690,Seychelles,Africa,97617
+694,Sierra Leone,Africa,8908040
+702,Singapore,Asia,5975383
+703,Slovakia,Europe,5425319
+704,Vietnam,Asia,104799174
+705,Slovenia,Europe,2099790
+706,Somalia,Africa,12693796
+710,South Africa,Africa,58048332
+716,Zimbabwe,Africa,15418674
+724,Spain,Europe,47222613
+728,South Sudan,Africa,12118379
+732,Western Sahara,Africa,565581
+736,Sudan,Africa,49197555
+740,Suriname,South_America,639759
+744,Svalbard and Jan Mayen,Europe,2926
+748,Eswatini,Africa,1130043
+752,Sweden,Europe,10536338
+756,Switzerland,Europe,8563760
+760,Syria,Asia,22933531
+762,Tajikistan,Asia,9245937
+764,Thailand,Asia,69794997
+768,Togo,Africa,8703961
+772,Tokelau,Oceania,1647
+776,Tonga,Oceania,105221
+780,Trinidad and Tobago,North_America,1407460
+784,United Arab Emirates,Asia,9973449
+788,Tunisia,Africa,11976182
+792,Turkey,Europe,83593483
+795,Turkmenistan,Asia,5690818
+796,Turks and Caicos Islands,North_America,59367
+798,Tuvalu,Oceania,11639
+800,Uganda,Africa,47729952
+804,Ukraine,Europe,43306477
+807,North Macedonia,Europe,2133410
+818,Egypt,Africa,109546720
+826,United Kingdom,Europe,68138484
+831,Guernsey,Europe,67642
+832,Jersey,Europe,102785
+833,Isle of Man,Europe,91840
+834,Tanzania,Africa,65642682
+840,United States,North_America,339665118
+850,United States Virgin Islands,North_America,104917
+854,Burkina Faso,Africa,22489126
+858,Uruguay,South_America,3416264
+860,Uzbekistan,Asia,31360836
+862,Venezuela,South_America,30518260
+876,Wallis and Futuna,Oceania,15929
+882,Samoa,Oceania,207501
+887,Yemen,Asia,31565602
+894,Zambia,Africa,20216029
