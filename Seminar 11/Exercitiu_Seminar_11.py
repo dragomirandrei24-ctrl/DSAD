@@ -4,6 +4,9 @@
 #procentele pentru variabile
 #reprezentati vizual scorurile
 
+
+# pune label la matricile pe care ti lea facut ai
+
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt

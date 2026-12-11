@@ -4,13 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="60fbd6eb-d08b-420d-86bc-90f11448be50" name="Changes" comment="Test">
-      <change afterPath="$PROJECT_DIR$/Seminar 11/Exercitiu_Seminar_11.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Seminar 11/bodyfat.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/PythonProject.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PythonProject.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/csv-editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/csv-editor.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="60fbd6eb-d08b-420d-86bc-90f11448be50" name="Changes" comment="Seminar_11">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Seminar 11/Exercitiu_Seminar_11.py" beforeDir="false" afterPath="$PROJECT_DIR$/Seminar 11/Exercitiu_Seminar_11.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,12 +29,12 @@
     &quot;assignee&quot;: &quot;dragomirandrei24-ctrl&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/dragomirandrei24-ctrl/DSAD.git&quot;,
-    &quot;accountId&quot;: &quot;c8b8908e-96e5-4534-a2d0-41051c94b427&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/dragomirandrei24-ctrl/DSAD.git",
+    "accountId": "ca74c40e-5ab4-42f1-9d9d-83aeb13977cb"
   }
-}</component>
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -181,7 +177,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795534897583</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Seminar_11">
+      <option name="closed" value="true" />
+      <created>1796972024653</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796972024653</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -200,6 +204,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Test" />
-    <option name="LAST_COMMIT_MESSAGE" value="Test" />
+    <MESSAGE value="Seminar_11" />
+    <option name="LAST_COMMIT_MESSAGE" value="Seminar_11" />
   </component>
 </project>
